@@ -11,7 +11,7 @@ const images = [
     url: "https://images.pexels.com/photos/219943/pexels-photo-219943.jpeg?dpr=2&h=750&w=1260",
     alt: "Group of Horses Running",
   },
-  {
+{
     url: "https://cdn.pixabay.com/photo/2019/05/17/09/27/the-alps-4209272_1280.jpg",
     alt: "Alpine Spring Meadows",
   },
@@ -24,3 +24,13 @@ const images = [
     alt: "Lighthouse Coast Sea",
   }
 ];
+// Select the gallery container
+  const gallery = document.querySelector('.gallery');
+
+// Create HTML markup for all images
+  const markup = images.map(image => {
+  return `<li><img src="${image.url}" alt="${image.alt}"></li>`;
+}).join('');
+
+// Insert all images into the gallery
+ gallery.insertAdjacentHTML('beforeend', markup);
